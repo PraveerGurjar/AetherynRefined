@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Glow / Browser Ring Accent -->
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.2"
+        android:pathData="M54,16 C78,16 92,30 92,54 C92,78 78,92 54,92 C30,92 16,78 16,54 C16,30 30,16 54,16 Z" />
+
+    <!-- Creative Modern Letter A (Sleek Geometric Browser Style) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,26 L32,82 H44 L49,68 H59 L64,82 H76 L54,26 Z M49.5,42 L58.5,58 H40.5 L49.5,42 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Aetheryn",
+  "description": "Zero-footprint hyper-private web browser with session isolation, tab password locks, proximity screen blackout, and panic wipe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
